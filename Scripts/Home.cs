@@ -1,0 +1,10 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class Home : MonoBehaviour
+{
+    public void GoHome()
+    {
+        SceneManager.LoadScene(0);
+    }
+}
